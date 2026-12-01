@@ -1,0 +1,41 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>DATABASE HACKING | Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="heading">
+      <div class="eyebrow">DATABASE HACKING</div>
+      <h1>データベースをハッキング</h1>
+      <p id="instruction">
+        数字を1から順番に押してください。5秒後に数字が消えます。
+      </p>
+    </header>
+
+    <div class="status-row">
+      <strong id="round">1/6</strong>
+      <span id="phase">数字を記憶してください</span>
+    </div>
+
+    <section id="playfield" class="playfield" aria-label="数字パネル">
+      <div id="countdown" class="countdown">5</div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+    </section>
+
+    <div class="footer">
+      <div class="progress-track">
+        <div id="progress" class="progress-fill"></div>
+      </div>
+      <button id="startBtn" class="action-btn">開始</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
